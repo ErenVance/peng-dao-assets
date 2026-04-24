@@ -1,0 +1,29 @@
+{
+  "name": "Peng",
+  "type": "BEP20",
+  "symbol": "PENG",
+  "decimals": 18,
+  "website": "https://pengdao.org",
+  "description": "Peng DAO governance token. An on-chain holding group built around the Zhuangzi 'Peng' metaphor: Kun gathers community sentiment, Peng takes flight and steers the DAO. ERC20Votes, hard-capped at 10B, 1B minted at Genesis as a fair airdrop to BNB depositors, the remaining 9B is a DAO-controlled mint allowance released only through Governor proposals behind a 12h Timelock.",
+  "explorer": "https://bscscan.com/token/0xF39A59E00Eb953BBa8C63A8b342efB7D3cfc8348",
+  "status": "active",
+  "id": "0xF39A59E00Eb953BBa8C63A8b342efB7D3cfc8348",
+  "links": [
+    {
+      "name": "twitter",
+      "url": "https://x.com/pengdao_org"
+    },
+    {
+      "name": "telegram",
+      "url": "https://t.me/KUN518866"
+    },
+    {
+      "name": "github",
+      "url": "https://github.com/ErenVance/peng-dao"
+    }
+  ],
+  "tags": [
+    "governance",
+    "defi"
+  ]
+}

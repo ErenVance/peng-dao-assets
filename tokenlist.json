@@ -1,0 +1,36 @@
+{
+  "name": "Peng DAO Token List",
+  "timestamp": "2026-04-24T00:00:00.000Z",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "logoURI": "https://cdn.jsdelivr.net/gh/ErenVance/peng-dao-assets@main/logos/kunpeng/kunpeng-256.png",
+  "keywords": [
+    "peng",
+    "dao",
+    "bnb chain",
+    "governance",
+    "kun"
+  ],
+  "tags": {
+    "governance": {
+      "name": "Governance",
+      "description": "Tokens with on-chain voting rights"
+    }
+  },
+  "tokens": [
+    {
+      "chainId": 56,
+      "address": "0xF39A59E00Eb953BBa8C63A8b342efB7D3cfc8348",
+      "name": "Peng",
+      "symbol": "PENG",
+      "decimals": 18,
+      "logoURI": "https://cdn.jsdelivr.net/gh/ErenVance/peng-dao-assets@main/blockchains/smartchain/assets/0xF39A59E00Eb953BBa8C63A8b342efB7D3cfc8348/logo.png",
+      "tags": [
+        "governance"
+      ]
+    }
+  ]
+}
